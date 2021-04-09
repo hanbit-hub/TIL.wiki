@@ -12,3 +12,6 @@
     - file : 단순히 로컬 컴퓨터의 파일을 열어 보여주는 것, 서버를 거치지 않는다.
     - localhost : 자기 자신의 컴퓨터
     - 127.0.0.1 : 자기 자신의 컴퓨터를 지칭하는 IP(Internet Protocol Adress)
+---
+- CSS
+  - HTML만으로는 여러 미적 요구들을 채울 수 없었기 때문에 생겨난 Style sheet 언어
