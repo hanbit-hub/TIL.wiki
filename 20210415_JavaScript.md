@@ -1,5 +1,5 @@
 # 오늘
-- JavaScript는
+- JavaScript 강의를 시작했다. 예제를 쭉 이어나갈 예정이다.
 # TIL
 - JavaScript
   - HTML은 정적인 것에 반하여 JavaScript는 동적이다.
