@@ -17,4 +17,5 @@
   - if(조건){...} : 괄호 안에 조건이 들어간다.
 ---
 - JavaScript
-  - document.querySelector('#ID명')
+  - document.querySelector('#ID명') : ID명으로 선택자를 찾는다.
+  - document.querySelector('#ID명').value : 선택자의 value 값을 가져온다.
