@@ -6,8 +6,8 @@
   - document.querySelector('...') : 단순히 번역한다면 문서에 선택자를 질문한다 정도가 된다, 괄호 안에는 반드시 작은 따옴표가 들어가야 한다.(큰 따옴표로 했더니 안됐다.)
 ---
 - JavaScript로 CSS의 style을 지정
-  - document.querySelector.style : CSS를 시작한다는 의미의 ```<style>``` 태그와 같은 역할
+  - document.querySelector('').style : CSS를 시작한다는 의미의 ```<style>``` 태그와 같은 역할
 ---
 -  JavaScript로 CSS의 속성을 지정
-  - document.querySelector.style.color='...' : CSS에서와 같이 폰트의 색상은 color로 쓴다, 마찬가지로 반드시 작은 따옴표로 색상을 적어주어야 한다.
-  - document.querySelector.style.backgroundColor='...' : CSS에서는 background-color이지만 JavaScript에서는 다르게 쓰인다, 마찬가지로 작은 따옴표를 사용해야 한다.
+  - document.querySelector('').style.color='...' : CSS에서와 같이 폰트의 색상은 color로 쓴다, 마찬가지로 반드시 작은 따옴표로 색상을 적어주어야 한다.
+  - document.querySelector('').style.backgroundColor='...' : CSS에서는 background-color이지만 JavaScript에서는 다르게 쓰인다, 마찬가지로 작은 따옴표를 사용해야 한다.
