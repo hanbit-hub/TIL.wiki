@@ -15,3 +15,6 @@
 ---
 - JavaScript 조건문
   - if(조건){...} : 괄호 안에 조건이 들어간다.
+---
+- JavaScript
+  - document.querySelector('#ID명')
