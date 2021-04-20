@@ -9,5 +9,5 @@
   - document.querySelector('선택자').style : CSS를 시작한다는 의미의 ```<style>``` 태그와 같은 역할
 ---
 -  JavaScript로 CSS의 속성을 지정
-  - document.querySelector('선택자').style.color='...' : CSS에서와 같이 폰트의 색상은 color로 쓴다, 마찬가지로 반드시 작은 따옴표로 색상을 적어주어야 한다.
-  - document.querySelector('선택자').style.backgroundColor='...' : CSS에서는 background-color이지만 JavaScript에서는 다르게 쓰인다, 마찬가지로 작은 따옴표를 사용해야 한다.
+    - document.querySelector('선택자').style.color='...' : CSS에서와 같이 폰트의 색상은 color로 쓴다, 마찬가지로 반드시 작은 따옴표로 색상을 적어주어야 한다.
+    - document.querySelector('선택자').style.backgroundColor='...' : CSS에서는 background-color이지만 JavaScript에서는 다르게 쓰인다, 마찬가지로 작은 따옴표를 사용해야 한다.
