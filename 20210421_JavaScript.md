@@ -11,3 +11,18 @@
 - JavaScript
   - ```document.querySelectorAll('...')``` : '...'에 부합하는 선택자를 모두 가져온다.(배열과 흡사한 형태로 가져옴)
   - ```document.querySelector('...')``` : '...'에 부합하는 선택자 중 0번째 인덱스를 가져온다.
+---
+- while문, 배열, if문의 활용 예시
+  - ```
+    i = 0;
+    aTag = document.querySelectorAll('a')
+    while(i < aTag.length) {
+      if(i === 0) {
+        aTag[i].style.color=head;
+        i++;
+      }
+      else {
+        aTag[i].style.color=list;
+        i++;
+      }
+    ```
