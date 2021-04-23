@@ -21,5 +21,5 @@
       for<var key in 객체명> {
         document.write(key+'<br>');    //객체 안의 key값들을 나열
         document.write(객체명[key]+'<br>');    //객체 안의 data값들을 나열
-    }
+      }
     </script>
