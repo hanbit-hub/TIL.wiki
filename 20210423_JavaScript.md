@@ -5,13 +5,21 @@
   - ```
     <script>
       var 객체명 = {
-        "key값" : "data",
-        "key값" : "data"
+        "key값" : "data값",
+        "key값" : "data값"
       };
     </script>
     ```
 ---
 - 객체를 추가하는 방법
-  - ```document.key값 = "data";``` : key값에 띄어쓰기가 없을 경우
-  - ```document["key값"] = "data";``` : key값에 띄어쓰기가 있을 경우
+  - ```객체명.key값 = "data값";``` : key값에 띄어쓰기가 없을 경우
+  - ```객체명["key값"] = "data값";``` : key값에 띄어쓰기가 있을 경우
 ---
+-Iterate(객체의 반복문)
+  - ```
+    <script>
+      for<var key in 객체명> {
+        document.write(key+'<br>');    //객체 안의 key값들을 나열
+        document.write(객체명[key]+'<br>');    //객체 안의 data값들을 나열
+    }
+    </script>
